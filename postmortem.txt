@@ -1,0 +1,13 @@
+=== Incident Postmortem Report ===
+Incident ID: INC001
+Type: malware
+Severity: high
+Details: Suspicious file found in C:\Users\Public
+Target: 127.0.0.1
+Timestamp: 14/11/2025, 1:01:31 am
+
+Summary:
+Automated incident response was executed.
+System isolated, rollback performed, and notification sent.
+
+===========================================

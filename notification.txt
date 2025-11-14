@@ -1,0 +1,8 @@
+🚨 Incident Alert 🚨
+ID: INC001
+Type: malware
+Severity: high
+Details: Suspicious file found in C:\Users\Public
+Target: 127.0.0.1
+
+Status: Automated response executed successfully.

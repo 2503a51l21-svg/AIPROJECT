@@ -1,0 +1,7 @@
+{
+  "default": {
+    "isolate": true,
+    "rollback": true,
+    "notify": true
+  }
+}
